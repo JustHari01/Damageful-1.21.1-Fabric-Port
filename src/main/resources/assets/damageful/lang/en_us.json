@@ -1,0 +1,19 @@
+{
+  "text.config.damageful.title": "Damageful",
+
+  "text.config.damageful.option.enabled": "Enabled",
+  "text.config.damageful.option.showPercentageText": "Show damage as percentage",
+  "text.config.damageful.option.showSelfDamage": "Show self damage",
+  "text.config.damageful.option.maxDistance": "Max distance",
+  "text.config.damageful.option.velocityMultiplier": "Velocity multiplier",
+  "text.config.damageful.option.gravityStrength": "Gravity strength",
+  "text.config.damageful.option.lifeTime": "Life time",
+  "text.config.damageful.option.randomVelocityXZ": "Random X and Z velocity",
+  "text.config.damageful.option.velocity": "Velocity",
+  "text.config.damageful.option.offset": "Offset",
+  "text.config.damageful.option.scale": "Scale",
+  "text.config.damageful.option.drawShadow": "Draw shadow",
+  "text.config.damageful.option.lowestDamageColor": "Lowest damage color",
+  "text.config.damageful.option.highestDamageColor": "Highest damage color",
+  "text.config.damageful.option.healColor": "Heal color"
+}

@@ -1,0 +1,19 @@
+{
+  "text.config.damageful.title": "Damageful",
+
+  "text.config.damageful.option.enabled": "Включен",
+  "text.config.damageful.option.showPercentageText": "Показывать урон как проценты",
+  "text.config.damageful.option.showSelfDamage": "Показывать урон по вам",
+  "text.config.damageful.option.maxDistance": "Максимальная дистанция",
+  "text.config.damageful.option.velocityMultiplier": "Множитель направления частиц",
+  "text.config.damageful.option.gravityStrength": "Сила гравитации",
+  "text.config.damageful.option.lifeTime": "Время жизни",
+  "text.config.damageful.option.randomVelocityXZ": "Случайная скорость X и Z",
+  "text.config.damageful.option.velocity": "Скорость",
+  "text.config.damageful.option.offset": "Смещение",
+  "text.config.damageful.option.scale": "Масштаб",
+  "text.config.damageful.option.drawShadow": "Рисовать тень",
+  "text.config.damageful.option.lowestDamageColor": "Цвет самого низкого урона",
+  "text.config.damageful.option.highestDamageColor": "Цвет самого высокого урона",
+  "text.config.damageful.option.healColor": "Цвет лечения"
+}
